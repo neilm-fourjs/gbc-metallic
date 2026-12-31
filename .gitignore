@@ -1,0 +1,7 @@
+*.zip
+*.bak*
+*.lst
+*.list
+*.out
+*.old
+*.log
